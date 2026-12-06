@@ -1,0 +1,41 @@
+Adversarial regression proof: oversized worker status line (>128 KiB MAX_ARG_STRLEN)
+drives the secondmate parent-task status path. Base (fa9858c) reproduces the
+reported "jq: Argument list too long" failure; target (e3cac401) succeeds and
+preserves the oversized raw event end-to-end.
+
+Fixture: parent home with one registered secondmate whose state/<id>.status is
+  "working: " + 140000*"x" + "\n"  (140010 bytes > 131072).
+
+BASE  (bin/fm-fleet-snapshot.sh @ fa9858c, --arg/--argjson form):
+  fm-fleet-snapshot.sh --json  =>  rc=1
+  stderr tail:
+    or see the jq manpage, or online docs  at https://stedolan.github.io/jq
+    fm-fleet-snapshot: task observation failed
+  -> snapshot aborts; state/home-summary.json republish is blocked. (Reported bug.)
+
+TARGET (bin/fm-fleet-snapshot.sh @ e3cac401, --rawfile/--slurpfile form):
+  fm-fleet-snapshot.sh --json  =>  rc=0
+  .secondmate_current.records[0].parent_event.raw length = 140009  (> 131072)
+  jq -e '(.parent_event.raw|length) > 131072'  =>  YES
+
+Red-green: fails before the fix, passes after. The oversized raw is carried by
+--rawfile/--slurpfile through status_event_json, task_json_row, and
+secondmate_current_json without hitting argv limits.
+
+Output-content equivalence (criterion 3), normal-size backlog, identical fixture,
+base vs target across all producer modes:
+  mode           deep_equal  sorted_keys_identical  bytes
+  child-json     yes         yes                    6640
+  summary        yes         yes                    1404
+  parent-json    yes         yes                    8988
+  contrib        yes         yes                    1439
+Only JSON key insertion order differs, and that variance is pre-existing jq
+nondeterminism (base-vs-base also differs); sorted-keys form is byte-identical.
+
+Canonical behavioral suite:
+  bin/fm-test-run.sh tests/fm-home-summary-refresh.test.sh  =>  exit=0 (26/26 ok)
+Including:
+  ok - watcher-carried status append publishes the real home summary
+  ok - large backlog snapshots and home-summary publication stay within exec limits
+  ok - parent snapshot consumes large child ledgers without argument transport
+  ok - parent snapshot carries oversized secondmate status lines by file

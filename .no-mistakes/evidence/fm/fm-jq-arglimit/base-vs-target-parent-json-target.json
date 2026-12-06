@@ -1,0 +1,313 @@
+{
+  "schema": "fm-fleet-snapshot.v1",
+  "generated": "2026-08-28T10:00:00Z",
+  "fm_home": "/tmp/fm-jq-cmp.QFDw3X/parent-home",
+  "roots": {
+    "fm_root": "/home/ubuntu/.no-mistakes/worktrees/9c45ef16ef2c/01M94JZ0MA0QF7NMGN04BWTBHD",
+    "state": "/tmp/fm-jq-cmp.QFDw3X/parent-home/state",
+    "data": "/tmp/fm-jq-cmp.QFDw3X/parent-home/data",
+    "config": "/tmp/fm-jq-cmp.QFDw3X/parent-home/config",
+    "projects": "/tmp/fm-jq-cmp.QFDw3X/parent-home/projects"
+  },
+  "backlog": {
+    "path": "/tmp/fm-jq-cmp.QFDw3X/parent-home/data/backlog.md",
+    "present": true,
+    "records": []
+  },
+  "tasks": [
+    {
+      "id": "child",
+      "kind": "secondmate",
+      "harness": "claude",
+      "mode": "secondmate",
+      "yolo": "off",
+      "branch": null,
+      "project": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+      "spawn_gen": null,
+      "backend": "tmux",
+      "remote": null,
+      "paths": {
+        "meta": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/parent-home/state/child.meta",
+          "present": true
+        },
+        "status_log": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/parent-home/state/child.status",
+          "present": true,
+          "kind": "event_history",
+          "last_event": {
+            "state": "working",
+            "note": "child is composing",
+            "raw": "working: child is composing",
+            "age_seconds": null
+          }
+        },
+        "worktree": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+          "present": true
+        },
+        "home": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+          "present": true
+        },
+        "report": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/parent-home/data/child/report.md",
+          "present": false
+        }
+      },
+      "secondmate_projects": [
+        "firstmate"
+      ],
+      "current_state": {
+        "state": "unknown",
+        "source": "none",
+        "detail": "backend target gone: fmtest:fm-child",
+        "raw": "state: unknown · source: none · backend target gone: fmtest:fm-child",
+        "observed_at": "2026-08-28T10:00:00Z",
+        "freshness": "fresh"
+      },
+      "endpoint": {
+        "target": "fmtest:fm-child",
+        "exists": false,
+        "agent_alive": "dead",
+        "status": "absent",
+        "observed_at": "2026-08-28T10:00:00Z",
+        "freshness": "fresh"
+      },
+      "pr": {
+        "url": null,
+        "source": "absent",
+        "head": null
+      },
+      "hints": {
+        "pending_decision": false,
+        "blocked_event": false,
+        "open_decisions": [],
+        "scout_report_present": false,
+        "last_event_text": "working: child is composing"
+      },
+      "actions": {
+        "send": "bin/fm-send.sh fm-child '<request>'",
+        "watch": "read status/doc return channel; do not routinely fm-peek a secondmate for answers",
+        "return_channel_note": "Secondmate answers come back through status/doc paths after a marked fm-send request."
+      },
+      "backlog": null
+    }
+  ],
+  "main_inventory": {
+    "valid": true,
+    "reason": null,
+    "orphan_in_flight": [],
+    "unstructured_current_count": 0
+  },
+  "contributions": {
+    "known": 0,
+    "checked": 0,
+    "counts": {
+      "captain": 0,
+      "fleet": 0,
+      "maintainer": 0,
+      "nobody": 0
+    },
+    "unmeasured": 0,
+    "complete": true,
+    "proven_clear": true,
+    "stale_verdicts": 0,
+    "missing_verdicts": 0,
+    "unreadable_records": 0,
+    "valid_until": 900,
+    "captain": [],
+    "captain_omitted": 0
+  },
+  "scout_reports": [],
+  "secondmate_current": {
+    "registry": {
+      "present": true,
+      "available": true,
+      "reason": null,
+      "provenance": "registered-table",
+      "path": "/tmp/fm-jq-cmp.QFDw3X/parent-home/data/secondmates.md",
+      "freshness": {
+        "status": "fresh",
+        "observed_at": "2026-08-28T10:00:00Z"
+      },
+      "records": [
+        {
+          "id": "child",
+          "home": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+          "host": null,
+          "root": null,
+          "remote": false,
+          "registered": true,
+          "registry_error": null
+        }
+      ],
+      "input_truncated": false,
+      "records_truncated": false,
+      "complete": true,
+      "reasons": [],
+      "lines_in_window": 1,
+      "records_in_window": 1
+    },
+    "records": [
+      {
+        "id": "child",
+        "home": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+        "host": null,
+        "remote": false,
+        "registered": true,
+        "spawn_gen": null,
+        "current": {
+          "state": "unknown",
+          "reason": "structured home state invalid: child current state unavailable: child-task"
+        },
+        "invalidity": {
+          "kind": "child_current_unavailable",
+          "ids": [
+            "child-task"
+          ]
+        },
+        "reconcile_inventory": {
+          "kind": "child_current_unavailable",
+          "ids": [
+            "child-task"
+          ]
+        },
+        "provenance": {
+          "selected": "structured-home",
+          "structured_home": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+          "summary_source": "local-ledger",
+          "summary_valid": false,
+          "trust": "partial-structured",
+          "parent_event_role": "historical-only"
+        },
+        "freshness": {
+          "status": "fresh",
+          "observed_at": "2026-08-28T10:00:00Z",
+          "age_seconds": 0
+        },
+        "active_children": [],
+        "decisions_open": [],
+        "holds": [],
+        "queued": [],
+        "contributions": {
+          "known": 0,
+          "checked": 0,
+          "counts": {
+            "captain": 0,
+            "fleet": 0,
+            "maintainer": 0,
+            "nobody": 0
+          },
+          "unmeasured": 0,
+          "complete": true,
+          "proven_clear": true,
+          "stale_verdicts": 0,
+          "missing_verdicts": 0,
+          "unreadable_records": 0,
+          "valid_until": 900,
+          "captain": [],
+          "captain_omitted": 0
+        },
+        "landed": [],
+        "endpoints": [
+          {
+            "id": "child-task",
+            "state": "unknown",
+            "source": "none",
+            "endpoint": {
+              "target": "fmtest:fm-child-task",
+              "exists": false,
+              "agent_alive": "not_checked",
+              "status": "absent",
+              "observed_at": "2026-08-28T10:00:00Z",
+              "freshness": "fresh"
+            }
+          }
+        ],
+        "counts": {
+          "active_children": 0,
+          "decisions_open": 0,
+          "holds": 0,
+          "queued": 0,
+          "landed": 0,
+          "endpoints": 1
+        },
+        "omitted": [],
+        "parent_event": {
+          "raw": "working: child is composing",
+          "note": "child is composing",
+          "age_seconds": null,
+          "open_activities": [
+            {
+              "key": "default",
+              "verb": "working",
+              "summary": "child is composing"
+            }
+          ],
+          "open_decisions": [],
+          "activity_scan": {
+            "records": [
+              {
+                "key": "default",
+                "verb": "working",
+                "summary": "child is composing"
+              }
+            ],
+            "available": true,
+            "input_truncated": false,
+            "retained_truncated": false,
+            "reasons": [],
+            "lines_in_window": 1,
+            "records_in_window": 1
+          },
+          "reconciliation": {
+            "provenance": "parent-status-keyed-fold",
+            "trust": "untrusted-supplement",
+            "activities": [
+              {
+                "key": "default",
+                "verb": "working",
+                "summary": "child is composing",
+                "verdict": "inconclusive",
+                "compared_to": "active_children",
+                "matched": null
+              }
+            ],
+            "decisions": [],
+            "contradiction": false,
+            "inconclusive": true
+          }
+        },
+        "terminal_evidence": {
+          "provenance": "parent-direct-report-terminal",
+          "trust": "untrusted-supplement",
+          "captured": false,
+          "observed_at": "2026-08-28T10:00:00Z",
+          "freshness": "not-collected",
+          "reason": "no useful contradiction check",
+          "lines": 0,
+          "bytes": 0,
+          "event_note_seen": false,
+          "contradiction": false
+        },
+        "contradiction": false
+      }
+    ],
+    "total_registered": 1,
+    "total": 1,
+    "shown": 1,
+    "truncated": 0
+  },
+  "secondmate_landed": {
+    "records": [],
+    "truncated": [],
+    "unreadable": [],
+    "partial": [
+      "/tmp/fm-jq-cmp.QFDw3X/child-home"
+    ]
+  },
+  "secondmate_guidance": {
+    "note": "For kind=secondmate, bearings selects validated structured state from that registered home; parent events and bounded terminal evidence are fallback-only supplements and never current-state authority."
+  }
+}

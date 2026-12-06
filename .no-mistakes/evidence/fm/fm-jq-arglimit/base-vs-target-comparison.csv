@@ -1,0 +1,5 @@
+mode,base_rc,target_rc,deep_equal,sorted_keys_identical,bytes
+child-json,0,0,yes,yes,6640
+summary,0,0,yes,yes,1404
+parent-json,0,0,yes,yes,8988
+contrib,0,0,yes,yes,1439

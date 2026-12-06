@@ -1,0 +1,233 @@
+{
+  "schema": "fm-fleet-snapshot.v1",
+  "generated": "2026-08-28T10:00:00Z",
+  "fm_home": "/tmp/fm-jq-cmp.QFDw3X/child-home",
+  "roots": {
+    "fm_root": "/home/ubuntu/.no-mistakes/worktrees/9c45ef16ef2c/01M94JZ0MA0QF7NMGN04BWTBHD",
+    "state": "/tmp/fm-jq-cmp.QFDw3X/child-home/state",
+    "data": "/tmp/fm-jq-cmp.QFDw3X/child-home/data",
+    "config": "/tmp/fm-jq-cmp.QFDw3X/child-home/config",
+    "projects": "/tmp/fm-jq-cmp.QFDw3X/child-home/projects"
+  },
+  "backlog": {
+    "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/data/backlog.md",
+    "records": [
+      {
+        "requires_child_metadata": true,
+        "reported": null,
+        "current_role": "worker",
+        "captain_actionable": false,
+        "unresolved_blocker_ids": [],
+        "hold_until": null,
+        "body_lines": [],
+        "blocked_by": null,
+        "completion": {
+          "date": null,
+          "verb": null
+        },
+        "since": "2026-08-28",
+        "pr_url": null,
+        "order": 1,
+        "done": null,
+        "hold_age_days": 0,
+        "hold_kind": null,
+        "local_note": null,
+        "structured": true,
+        "hold_set": null,
+        "hold_bucket": null,
+        "state": "in_flight",
+        "checked": false,
+        "hold_reason": null,
+        "raw": "- [ ] child-task - Publish the child ledger (repo: firstmate) (kind: ship) (since 2026-08-28)",
+        "title": "Publish the child ledger",
+        "links": [],
+        "merged": null,
+        "id": "child-task",
+        "report_path": null,
+        "blocked_reason": null,
+        "priority": null,
+        "repo": "firstmate",
+        "blocked_by_ids": [],
+        "body_excerpt": null,
+        "kind": "ship"
+      }
+    ],
+    "present": true
+  },
+  "tasks": [
+    {
+      "id": "child-task",
+      "kind": "ship",
+      "harness": "claude",
+      "mode": "no-mistakes",
+      "yolo": "",
+      "branch": null,
+      "project": "firstmate",
+      "spawn_gen": "fm.child123456",
+      "backend": "tmux",
+      "remote": null,
+      "paths": {
+        "meta": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/state/child-task.meta",
+          "present": true
+        },
+        "status_log": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/state/child-task.status",
+          "present": true,
+          "kind": "event_history",
+          "last_event": {
+            "state": "working",
+            "note": "wiring the child ledger",
+            "raw": "working: wiring the child ledger",
+            "age_seconds": null
+          }
+        },
+        "worktree": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/projects/task",
+          "present": true
+        },
+        "home": {
+          "path": null,
+          "present": false
+        },
+        "report": {
+          "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/data/child-task/report.md",
+          "present": false
+        }
+      },
+      "secondmate_projects": [],
+      "current_state": {
+        "state": "unknown",
+        "source": "none",
+        "detail": "backend target gone: fmtest:fm-child-task",
+        "raw": "state: unknown · source: none · backend target gone: fmtest:fm-child-task",
+        "observed_at": "2026-08-28T10:00:00Z",
+        "freshness": "fresh"
+      },
+      "endpoint": {
+        "target": "fmtest:fm-child-task",
+        "exists": false,
+        "agent_alive": "not_checked",
+        "status": "absent",
+        "observed_at": "2026-08-28T10:00:00Z",
+        "freshness": "fresh"
+      },
+      "pr": {
+        "url": null,
+        "source": "absent",
+        "head": null
+      },
+      "hints": {
+        "pending_decision": false,
+        "blocked_event": false,
+        "open_decisions": [],
+        "scout_report_present": false,
+        "last_event_text": "working: wiring the child ledger"
+      },
+      "actions": {
+        "watch": "bin/fm-peek.sh fm-child-task",
+        "steer": "bin/fm-send.sh fm-child-task '<instruction>'",
+        "return_channel_note": null
+      },
+      "backlog": {
+        "requires_child_metadata": true,
+        "reported": null,
+        "current_role": "worker",
+        "captain_actionable": false,
+        "unresolved_blocker_ids": [],
+        "hold_until": null,
+        "body_lines": [],
+        "blocked_by": null,
+        "completion": {
+          "date": null,
+          "verb": null
+        },
+        "since": "2026-08-28",
+        "pr_url": null,
+        "order": 1,
+        "done": null,
+        "hold_age_days": 0,
+        "hold_kind": null,
+        "local_note": null,
+        "structured": true,
+        "hold_set": null,
+        "hold_bucket": null,
+        "state": "in_flight",
+        "checked": false,
+        "hold_reason": null,
+        "raw": "- [ ] child-task - Publish the child ledger (repo: firstmate) (kind: ship) (since 2026-08-28)",
+        "title": "Publish the child ledger",
+        "links": [],
+        "merged": null,
+        "id": "child-task",
+        "report_path": null,
+        "blocked_reason": null,
+        "priority": null,
+        "repo": "firstmate",
+        "blocked_by_ids": [],
+        "body_excerpt": null,
+        "kind": "ship"
+      }
+    }
+  ],
+  "main_inventory": {
+    "valid": true,
+    "reason": null,
+    "orphan_in_flight": [],
+    "unstructured_current_count": 0
+  },
+  "contributions": {
+    "known": 0,
+    "checked": 0,
+    "counts": {
+      "captain": 0,
+      "fleet": 0,
+      "maintainer": 0,
+      "nobody": 0
+    },
+    "unmeasured": 0,
+    "complete": true,
+    "proven_clear": true,
+    "stale_verdicts": 0,
+    "missing_verdicts": 0,
+    "unreadable_records": 0,
+    "valid_until": 900,
+    "captain": [],
+    "captain_omitted": 0
+  },
+  "scout_reports": [],
+  "secondmate_current": {
+    "registry": {
+      "present": false,
+      "available": true,
+      "complete": true,
+      "reason": null,
+      "provenance": "registered-table",
+      "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/data/secondmates.md",
+      "freshness": {
+        "status": "fresh",
+        "observed_at": "2026-08-28T10:00:00Z"
+      },
+      "records": [],
+      "input_truncated": false,
+      "records_truncated": false,
+      "reasons": [],
+      "lines_in_window": 0,
+      "records_in_window": 0
+    },
+    "records": [],
+    "total_registered": 0,
+    "total": 0,
+    "shown": 0,
+    "truncated": 0
+  },
+  "secondmate_landed": {
+    "records": [],
+    "truncated": [],
+    "unreadable": [],
+    "partial": []
+  },
+  "secondmate_guidance": {
+    "note": "For kind=secondmate, bearings selects validated structured state from that registered home; parent events and bounded terminal evidence are fallback-only supplements and never current-state authority."
+  }
+}

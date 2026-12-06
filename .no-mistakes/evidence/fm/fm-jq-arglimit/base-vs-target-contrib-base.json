@@ -1,0 +1,58 @@
+{
+  "backlog": {
+    "records": [
+      {
+        "blocked_by": null,
+        "hold_until": null,
+        "links": [],
+        "order": 1,
+        "hold_kind": null,
+        "hold_reason": null,
+        "blocked_reason": null,
+        "structured": true,
+        "completion": {
+          "verb": null,
+          "date": null
+        },
+        "priority": null,
+        "report_path": null,
+        "hold_age_days": 0,
+        "body_excerpt": null,
+        "raw": "- [ ] child-task - Publish the child ledger (repo: firstmate) (kind: ship) (since 2026-08-28)",
+        "done": null,
+        "pr_url": null,
+        "hold_set": null,
+        "checked": false,
+        "state": "in_flight",
+        "id": "child-task",
+        "captain_actionable": false,
+        "current_role": "worker",
+        "requires_child_metadata": true,
+        "reported": null,
+        "blocked_by_ids": [],
+        "hold_bucket": null,
+        "merged": null,
+        "body_lines": [],
+        "local_note": null,
+        "title": "Publish the child ledger",
+        "unresolved_blocker_ids": [],
+        "repo": "firstmate",
+        "kind": "ship",
+        "since": "2026-08-28"
+      }
+    ],
+    "path": "/tmp/fm-jq-cmp.QFDw3X/child-home/data/backlog.md",
+    "present": true
+  },
+  "tasks": [
+    {
+      "id": "child-task",
+      "kind": "ship",
+      "pr": {
+        "url": "",
+        "head": ""
+      },
+      "merge_authority": "attended"
+    }
+  ]
+}
